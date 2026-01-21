@@ -1,18 +1,18 @@
-PROJECT NAME:
-Movie Ticket Booking Microservice API
+**PROJECT NAME:**
+**Movie Ticket Booking Microservice API**
 
 
-PROJECT TYPE:
-Spring Boot Microservice Application
+**PROJECT TYPE:**
+**Spring Boot Microservice Application**
 
-DESCRIPTION:
+**DESCRIPTION:**
 This project is a Movie Ticket Booking Microservice developed using Spring Boot.
 It provides REST APIs to manage movie details and ticket booking operations.
 The application follows layered architecture (Controller, Service, Repository).
 It is integrated with MySQL database and uses Spring Data JPA for persistence.
 The project is designed to demonstrate real-time microservice development skills.
 
-TECHNOLOGIES USED:
+**TECHNOLOGIES USED:**
 - Java 17
 - Spring Boot 3.x
 - Spring Data JPA
@@ -23,28 +23,28 @@ TECHNOLOGIES USED:
 - Maven
 - Git & GitHub
 
-MODULES:
-1. Movie Management
+**MODULES:**
+**1. Movie Management**
    - Add movie details
    - View all movies
    - Get movie by ID
    - Update movie details
    - Delete movie
 
-2. Booking Management
+**2. Booking Management**
    - Book movie tickets
    - View all bookings
    - Get booking by ID
    - Update booking details
    - Cancel booking
 
-ARCHITECTURE:
+**ARCHITECTURE:**
 - Controller Layer: Handles REST requests
 - Service Layer: Business logic implementation
 - Repository Layer: Database operations using JPA
 - Model Layer: Entity classes
 
-PORT & ENDPOINTS:
+**PORT & ENDPOINTS:**
 - POST   /postMovie
 - GET    /getMovies
 - GET    /getMovie/{movieId}
